@@ -1,0 +1,8 @@
+start
+    declare 1Invalid = 100    ## Error: Starts with digit
+    declare Price = 12.34.56  ## Error: Malformed float
+    
+    declare Email = "user@   ## Error: Unterminated string
+    
+    $ @                       ## Error: Illegal characters
+finish

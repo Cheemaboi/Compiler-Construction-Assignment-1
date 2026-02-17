@@ -1,0 +1,12 @@
+start
+declare Count = +100
+declare Pi = 3.14159
+## This is a single line comment
+loop (Count > 0) {
+    output "Hello World"
+    Count -= 1
+}
+#* This is a multi-line comment 
+   Nested #* comments *# work too!
+*#
+finish

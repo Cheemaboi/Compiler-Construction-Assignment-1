@@ -1,0 +1,13 @@
+start
+    declare Result = 0.0
+    declare Val_ue = 1.5e-2  ## Scientific notation with negative exponent
+    
+    Result = Val_ue * (4.5 + 2.0) / 3.0
+    
+    ## Complex logic
+    condition (Result >= 10.0 && Val_ue != 0.0) {
+        output "Valid"
+    } else {
+        Result = Result ** 2
+    }
+finish

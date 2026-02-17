@@ -1,0 +1,9 @@
+start
+    ## Single line comment ignored
+    
+    #* Multi-line comment ignored
+       #* Nested comment ignored too *#
+    *#
+    
+    declare X = 10
+finish

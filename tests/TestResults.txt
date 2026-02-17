@@ -1,0 +1,938 @@
+TEST1
+C:\Users\cheem\OneDrive\Desktop\22i-0912-22i0817-D\src>java Main ../tests/test1.lang
+
+====== MANUAL SCANNER ======
+
+<KEYWORD_START, "start", Line: 1, Col: 1>
+
+<KEYWORD_DECLARE, "declare", Line: 2, Col: 1>
+
+<IDENTIFIER, "Count", Line: 2, Col: 9>
+
+<OP_ASSIGNMENT, "=", Line: 2, Col: 15>
+
+<INTEGER_LITERAL, "+100", Line: 2, Col: 17>
+
+<KEYWORD_DECLARE, "declare", Line: 3, Col: 1>
+
+<IDENTIFIER, "Pi", Line: 3, Col: 9>
+
+<OP_ASSIGNMENT, "=", Line: 3, Col: 12>
+
+<FLOAT_LITERAL, "3.14159", Line: 3, Col: 14>
+
+<KEYWORD_LOOP, "loop", Line: 5, Col: 1>
+
+<PUNCTUATOR, "(", Line: 5, Col: 6>
+
+<IDENTIFIER, "Count", Line: 5, Col: 7>
+
+<OP_RELATIONAL, ">", Line: 5, Col: 13>
+
+<INTEGER_LITERAL, "0", Line: 5, Col: 15>
+
+<PUNCTUATOR, ")", Line: 5, Col: 16>
+
+<PUNCTUATOR, "{", Line: 5, Col: 18>
+
+<KEYWORD_OUTPUT, "output", Line: 6, Col: 5>
+
+<STRING_LITERAL, ""Hello World"", Line: 6, Col: 12>
+
+<IDENTIFIER, "Count", Line: 7, Col: 5>
+
+<OP_ASSIGNMENT, "-=", Line: 7, Col: 11>
+
+<INTEGER_LITERAL, "1", Line: 7, Col: 14>
+
+<PUNCTUATOR, "}", Line: 8, Col: 1>
+
+<KEYWORD_FINISH, "finish", Line: 12, Col: 1>
+
+
+
+--- Scanner Statistics ---
+
+Total Tokens: 23
+
+Lines Processed: 12
+
+Comments Removed: 2
+
+KEYWORD_START: 1
+
+KEYWORD_DECLARE: 2
+
+STRING_LITERAL: 1
+
+KEYWORD_OUTPUT: 1
+
+KEYWORD_LOOP: 1
+
+OP_RELATIONAL: 1
+
+IDENTIFIER: 4
+
+PUNCTUATOR: 4
+
+INTEGER_LITERAL: 3
+
+OP_ASSIGNMENT: 3
+
+FLOAT_LITERAL: 1
+
+KEYWORD_FINISH: 1
+
+
+
+--- Symbol Table ---
+
+Identifier           Type            First Line Frequency
+
+-----------------------------------------------------------
+
+Pi                   Identifier      3          1
+
+Count                Identifier      2          3
+
+
+
+--- Error Report ---
+
+
+
+
+
+====== JFLEX SCANNER ======
+
+<KEYWORD_START, "start", Line: 1, Col: 1>
+
+<KEYWORD_DECLARE, "declare", Line: 2, Col: 1>
+
+<IDENTIFIER, "Count", Line: 2, Col: 9>
+
+<OP_ASSIGNMENT, "=", Line: 2, Col: 15>
+
+<INTEGER_LITERAL, "+100", Line: 2, Col: 17>
+
+<KEYWORD_DECLARE, "declare", Line: 3, Col: 1>
+
+<IDENTIFIER, "Pi", Line: 3, Col: 9>
+
+<OP_ASSIGNMENT, "=", Line: 3, Col: 12>
+
+<FLOAT_LITERAL, "3.14159", Line: 3, Col: 14>
+
+<KEYWORD_LOOP, "loop", Line: 5, Col: 1>
+
+<PUNCTUATOR, "(", Line: 5, Col: 6>
+
+<IDENTIFIER, "Count", Line: 5, Col: 7>
+
+<OP_RELATIONAL, ">", Line: 5, Col: 13>
+
+<INTEGER_LITERAL, "0", Line: 5, Col: 15>
+
+<PUNCTUATOR, ")", Line: 5, Col: 16>
+
+<PUNCTUATOR, "{", Line: 5, Col: 18>
+
+<KEYWORD_OUTPUT, "output", Line: 6, Col: 5>
+
+<STRING_LITERAL, ""Hello World"", Line: 6, Col: 12>
+
+<IDENTIFIER, "Count", Line: 7, Col: 5>
+
+<OP_ASSIGNMENT, "-=", Line: 7, Col: 11>
+
+<INTEGER_LITERAL, "1", Line: 7, Col: 14>
+
+<PUNCTUATOR, "}", Line: 8, Col: 1>
+
+<KEYWORD_FINISH, "finish", Line: 12, Col: 1>
+
+
+
+--- Symbol Table ---
+
+Identifier           Type            First Line Frequency
+
+-----------------------------------------------------------
+
+Pi                   Identifier      3          1
+
+Count                Identifier      2          3
+
+
+
+--- Error Report ---
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+TEST2
+====== MANUAL SCANNER ======
+
+<KEYWORD_START, "start", Line: 1, Col: 1>
+
+<KEYWORD_DECLARE, "declare", Line: 2, Col: 5>
+
+<IDENTIFIER, "Result", Line: 2, Col: 13>
+
+<OP_ASSIGNMENT, "=", Line: 2, Col: 20>
+
+<FLOAT_LITERAL, "0.0", Line: 2, Col: 22>
+
+<KEYWORD_DECLARE, "declare", Line: 3, Col: 5>
+
+<IDENTIFIER, "Val_ue", Line: 3, Col: 13>
+
+<OP_ASSIGNMENT, "=", Line: 3, Col: 20>
+
+<FLOAT_LITERAL, "1.5e-2", Line: 3, Col: 22>
+
+<IDENTIFIER, "Result", Line: 5, Col: 5>
+
+<OP_ASSIGNMENT, "=", Line: 5, Col: 12>
+
+<IDENTIFIER, "Val_ue", Line: 5, Col: 14>
+
+<OP_ARITHMETIC, "*", Line: 5, Col: 21>
+
+<PUNCTUATOR, "(", Line: 5, Col: 23>
+
+<FLOAT_LITERAL, "4.5", Line: 5, Col: 24>
+
+<OP_ARITHMETIC, "+", Line: 5, Col: 28>
+
+<FLOAT_LITERAL, "2.0", Line: 5, Col: 30>
+
+<PUNCTUATOR, ")", Line: 5, Col: 33>
+
+<OP_ARITHMETIC, "/", Line: 5, Col: 35>
+
+<FLOAT_LITERAL, "3.0", Line: 5, Col: 37>
+
+<KEYWORD_CONDITION, "condition", Line: 8, Col: 5>
+
+<PUNCTUATOR, "(", Line: 8, Col: 15>
+
+<IDENTIFIER, "Result", Line: 8, Col: 16>
+
+<OP_RELATIONAL, ">=", Line: 8, Col: 23>
+
+<FLOAT_LITERAL, "10.0", Line: 8, Col: 26>
+
+<OP_LOGICAL, "&&", Line: 8, Col: 31>
+
+<IDENTIFIER, "Val_ue", Line: 8, Col: 34>
+
+<OP_RELATIONAL, "!=", Line: 8, Col: 41>
+
+<FLOAT_LITERAL, "0.0", Line: 8, Col: 44>
+
+<PUNCTUATOR, ")", Line: 8, Col: 47>
+
+<PUNCTUATOR, "{", Line: 8, Col: 49>
+
+<KEYWORD_OUTPUT, "output", Line: 9, Col: 9>
+
+<STRING_LITERAL, ""Valid"", Line: 9, Col: 16>
+
+<PUNCTUATOR, "}", Line: 10, Col: 5>
+
+<KEYWORD_ELSE, "else", Line: 10, Col: 7>
+
+<PUNCTUATOR, "{", Line: 10, Col: 12>
+
+<IDENTIFIER, "Result", Line: 11, Col: 9>
+
+<OP_ASSIGNMENT, "=", Line: 11, Col: 16>
+
+<IDENTIFIER, "Result", Line: 11, Col: 18>
+
+<OP_ARITHMETIC, "**", Line: 11, Col: 25>
+
+<INTEGER_LITERAL, "2", Line: 11, Col: 28>
+
+<PUNCTUATOR, "}", Line: 12, Col: 5>
+
+<KEYWORD_FINISH, "finish", Line: 13, Col: 1>
+
+
+
+--- Scanner Statistics ---
+
+Total Tokens: 43
+
+Lines Processed: 13
+
+Comments Removed: 2
+
+KEYWORD_ELSE: 1
+
+OP_LOGICAL: 1
+
+OP_RELATIONAL: 2
+
+IDENTIFIER: 8
+
+FLOAT_LITERAL: 7
+
+OP_ARITHMETIC: 4
+
+STRING_LITERAL: 1
+
+KEYWORD_START: 1
+
+KEYWORD_DECLARE: 2
+
+KEYWORD_OUTPUT: 1
+
+PUNCTUATOR: 8
+
+INTEGER_LITERAL: 1
+
+KEYWORD_CONDITION: 1
+
+KEYWORD_FINISH: 1
+
+OP_ASSIGNMENT: 4
+
+
+
+--- Symbol Table ---
+
+Identifier           Type            First Line Frequency
+
+-----------------------------------------------------------
+
+Val_ue               Identifier      3          3
+
+Result               Identifier      2          5
+
+
+
+--- Error Report ---
+
+
+
+
+
+====== JFLEX SCANNER ======
+
+<KEYWORD_START, "start", Line: 1, Col: 1>
+
+<KEYWORD_DECLARE, "declare", Line: 2, Col: 5>
+
+<IDENTIFIER, "Result", Line: 2, Col: 13>
+
+<OP_ASSIGNMENT, "=", Line: 2, Col: 20>
+
+<FLOAT_LITERAL, "0.0", Line: 2, Col: 22>
+
+<KEYWORD_DECLARE, "declare", Line: 3, Col: 5>
+
+<IDENTIFIER, "Val_ue", Line: 3, Col: 13>
+
+<OP_ASSIGNMENT, "=", Line: 3, Col: 20>
+
+<FLOAT_LITERAL, "1.5e-2", Line: 3, Col: 22>
+
+<IDENTIFIER, "Result", Line: 5, Col: 5>
+
+<OP_ASSIGNMENT, "=", Line: 5, Col: 12>
+
+<IDENTIFIER, "Val_ue", Line: 5, Col: 14>
+
+<OP_ARITHMETIC, "*", Line: 5, Col: 21>
+
+<PUNCTUATOR, "(", Line: 5, Col: 23>
+
+<FLOAT_LITERAL, "4.5", Line: 5, Col: 24>
+
+<OP_ARITHMETIC, "+", Line: 5, Col: 28>
+
+<FLOAT_LITERAL, "2.0", Line: 5, Col: 30>
+
+<PUNCTUATOR, ")", Line: 5, Col: 33>
+
+<OP_ARITHMETIC, "/", Line: 5, Col: 35>
+
+<FLOAT_LITERAL, "3.0", Line: 5, Col: 37>
+
+<KEYWORD_CONDITION, "condition", Line: 8, Col: 5>
+
+<PUNCTUATOR, "(", Line: 8, Col: 15>
+
+<IDENTIFIER, "Result", Line: 8, Col: 16>
+
+<OP_RELATIONAL, ">=", Line: 8, Col: 23>
+
+<FLOAT_LITERAL, "10.0", Line: 8, Col: 26>
+
+<OP_LOGICAL, "&&", Line: 8, Col: 31>
+
+<IDENTIFIER, "Val_ue", Line: 8, Col: 34>
+
+<OP_RELATIONAL, "!=", Line: 8, Col: 41>
+
+<FLOAT_LITERAL, "0.0", Line: 8, Col: 44>
+
+<PUNCTUATOR, ")", Line: 8, Col: 47>
+
+<PUNCTUATOR, "{", Line: 8, Col: 49>
+
+<KEYWORD_OUTPUT, "output", Line: 9, Col: 9>
+
+<STRING_LITERAL, ""Valid"", Line: 9, Col: 16>
+
+<PUNCTUATOR, "}", Line: 10, Col: 5>
+
+<KEYWORD_ELSE, "else", Line: 10, Col: 7>
+
+<PUNCTUATOR, "{", Line: 10, Col: 12>
+
+<IDENTIFIER, "Result", Line: 11, Col: 9>
+
+<OP_ASSIGNMENT, "=", Line: 11, Col: 16>
+
+<IDENTIFIER, "Result", Line: 11, Col: 18>
+
+<OP_ARITHMETIC, "**", Line: 11, Col: 25>
+
+<INTEGER_LITERAL, "2", Line: 11, Col: 28>
+
+<PUNCTUATOR, "}", Line: 12, Col: 5>
+
+<KEYWORD_FINISH, "finish", Line: 13, Col: 1>
+
+
+
+--- Symbol Table ---
+
+Identifier           Type            First Line Frequency
+
+-----------------------------------------------------------
+
+Val_ue               Identifier      3          3
+
+Result               Identifier      2          5
+
+
+
+--- Error Report ---
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+TEST3
+====== MANUAL SCANNER ======
+
+<KEYWORD_START, "start", Line: 1, Col: 1>
+
+<KEYWORD_DECLARE, "declare", Line: 2, Col: 5>
+
+<IDENTIFIER, "Mes_sage", Line: 2, Col: 13>
+
+<OP_ASSIGNMENT, "=", Line: 2, Col: 22>
+
+<STRING_LITERAL, ""Line 1\nLine 2\tTabbed"", Line: 2, Col: 24>
+
+<KEYWORD_DECLARE, "declare", Line: 3, Col: 5>
+
+<IDENTIFIER, "Char_test", Line: 3, Col: 13>
+
+<OP_ASSIGNMENT, "=", Line: 3, Col: 23>
+
+<CHAR_LITERAL, "'A'", Line: 3, Col: 25>
+
+<KEYWORD_DECLARE, "declare", Line: 4, Col: 5>
+
+<IDENTIFIER, "New_line", Line: 4, Col: 13>
+
+<OP_ASSIGNMENT, "=", Line: 4, Col: 22>
+
+<CHAR_LITERAL, "'\n'", Line: 4, Col: 24>
+
+<KEYWORD_DECLARE, "declare", Line: 6, Col: 5>
+
+<IDENTIFIER, "Is_valid", Line: 6, Col: 13>
+
+<OP_ASSIGNMENT, "=", Line: 6, Col: 22>
+
+<BOOLEAN_LITERAL, "true", Line: 6, Col: 24>
+
+<KEYWORD_OUTPUT, "output", Line: 7, Col: 5>
+
+<IDENTIFIER, "Mes_sage", Line: 7, Col: 12>
+
+<KEYWORD_FINISH, "finish", Line: 8, Col: 1>
+
+
+
+--- Scanner Statistics ---
+
+Total Tokens: 20
+
+Lines Processed: 8
+
+Comments Removed: 0
+
+KEYWORD_START: 1
+
+KEYWORD_DECLARE: 4
+
+BOOLEAN_LITERAL: 1
+
+KEYWORD_FINISH: 1
+
+IDENTIFIER: 5
+
+KEYWORD_OUTPUT: 1
+
+STRING_LITERAL: 1
+
+OP_ASSIGNMENT: 4
+
+CHAR_LITERAL: 2
+
+
+
+--- Symbol Table ---
+
+Identifier           Type            First Line Frequency
+
+-----------------------------------------------------------
+
+Char_test            Identifier      3          1
+
+New_line             Identifier      4          1
+
+Is_valid             Identifier      6          1
+
+Mes_sage             Identifier      2          2
+
+
+
+--- Error Report ---
+
+
+
+
+
+====== JFLEX SCANNER ======
+
+<KEYWORD_START, "start", Line: 1, Col: 1>
+
+<KEYWORD_DECLARE, "declare", Line: 2, Col: 5>
+
+<IDENTIFIER, "Mes_sage", Line: 2, Col: 13>
+
+<OP_ASSIGNMENT, "=", Line: 2, Col: 22>
+
+<STRING_LITERAL, ""Line 1\nLine 2\tTabbed"", Line: 2, Col: 24>
+
+<KEYWORD_DECLARE, "declare", Line: 3, Col: 5>
+
+<IDENTIFIER, "Char_test", Line: 3, Col: 13>
+
+<OP_ASSIGNMENT, "=", Line: 3, Col: 23>
+
+<CHAR_LITERAL, "'A'", Line: 3, Col: 25>
+
+<KEYWORD_DECLARE, "declare", Line: 4, Col: 5>
+
+<IDENTIFIER, "New_line", Line: 4, Col: 13>
+
+<OP_ASSIGNMENT, "=", Line: 4, Col: 22>
+
+<CHAR_LITERAL, "'\n'", Line: 4, Col: 24>
+
+<KEYWORD_DECLARE, "declare", Line: 6, Col: 5>
+
+<IDENTIFIER, "Is_valid", Line: 6, Col: 13>
+
+<OP_ASSIGNMENT, "=", Line: 6, Col: 22>
+
+<BOOLEAN_LITERAL, "true", Line: 6, Col: 24>
+
+<KEYWORD_OUTPUT, "output", Line: 7, Col: 5>
+
+<IDENTIFIER, "Mes_sage", Line: 7, Col: 12>
+
+<KEYWORD_FINISH, "finish", Line: 8, Col: 1>
+
+
+
+--- Symbol Table ---
+
+Identifier           Type            First Line Frequency
+
+-----------------------------------------------------------
+
+Char_test            Identifier      3          1
+
+New_line             Identifier      4          1
+
+Is_valid             Identifier      6          1
+
+Mes_sage             Identifier      2          2
+
+
+
+--- Error Report ---
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+TEST4
+C:\Users\cheem\OneDrive\Desktop\22i-0912-22i0817-D\src>java Main ../tests/test4.lang
+
+====== MANUAL SCANNER ======
+
+<KEYWORD_START, "start", Line: 1, Col: 1>
+
+<KEYWORD_DECLARE, "declare", Line: 2, Col: 5>
+
+<INTEGER_LITERAL, "1", Line: 2, Col: 13>
+
+<IDENTIFIER, "Invalid", Line: 2, Col: 14>
+
+<OP_ASSIGNMENT, "=", Line: 2, Col: 22>
+
+<INTEGER_LITERAL, "100", Line: 2, Col: 24>
+
+<KEYWORD_DECLARE, "declare", Line: 3, Col: 5>
+
+<IDENTIFIER, "Price", Line: 3, Col: 13>
+
+<OP_ASSIGNMENT, "=", Line: 3, Col: 19>
+
+<FLOAT_LITERAL, "12.34", Line: 3, Col: 21>
+
+[ERROR] Unknown Character at Line 3, Col 26: '.' -> Character not recognized
+
+<INTEGER_LITERAL, "56", Line: 3, Col: 27>
+
+<KEYWORD_DECLARE, "declare", Line: 5, Col: 5>
+
+<IDENTIFIER, "Email", Line: 5, Col: 13>
+
+<OP_ASSIGNMENT, "=", Line: 5, Col: 19>
+
+' -> String missing closing quotene 5, Col 21: '"user@   ## Error: Unterminated string
+
+", Line: 5, Col: 21>ser@   ## Error: Unterminated string
+
+[ERROR] Unknown Character at Line 7, Col 5: '$' -> Character not recognized
+
+[ERROR] Unknown Character at Line 7, Col 7: '@' -> Character not recognized
+
+<KEYWORD_FINISH, "finish", Line: 8, Col: 1>
+
+
+
+--- Scanner Statistics ---
+
+Total Tokens: 16
+
+Lines Processed: 8
+
+Comments Removed: 3
+
+KEYWORD_START: 1
+
+KEYWORD_DECLARE: 3
+
+STRING_LITERAL: 1
+
+KEYWORD_FINISH: 1
+
+OP_ASSIGNMENT: 3
+
+IDENTIFIER: 3
+
+INTEGER_LITERAL: 3
+
+FLOAT_LITERAL: 1
+
+
+
+--- Symbol Table ---
+
+Identifier           Type            First Line Frequency
+
+-----------------------------------------------------------
+
+Email                Identifier      5          1
+
+Price                Identifier      3          1
+
+Invalid              Identifier      2          1
+
+
+
+--- Error Report ---
+
+[ERROR] Unknown Character at Line 3, Col 26: '.' -> Character not recognized
+
+' -> String missing closing quotene 5, Col 21: '"user@   ## Error: Unterminated string
+
+[ERROR] Unknown Character at Line 7, Col 5: '$' -> Character not recognized
+
+[ERROR] Unknown Character at Line 7, Col 7: '@' -> Character not recognized
+
+
+
+
+
+====== JFLEX SCANNER ======
+
+<KEYWORD_START, "start", Line: 1, Col: 1>
+
+<KEYWORD_DECLARE, "declare", Line: 2, Col: 5>
+
+<INTEGER_LITERAL, "1", Line: 2, Col: 13>
+
+<IDENTIFIER, "Invalid", Line: 2, Col: 14>
+
+<OP_ASSIGNMENT, "=", Line: 2, Col: 22>
+
+<INTEGER_LITERAL, "100", Line: 2, Col: 24>
+
+<KEYWORD_DECLARE, "declare", Line: 3, Col: 5>
+
+<IDENTIFIER, "Price", Line: 3, Col: 13>
+
+<OP_ASSIGNMENT, "=", Line: 3, Col: 19>
+
+<FLOAT_LITERAL, "12.34", Line: 3, Col: 21>
+
+[ERROR] Illegal Character at Line 3, Col 26: '.' -> Character not defined in rules
+
+<INTEGER_LITERAL, "56", Line: 3, Col: 27>
+
+<KEYWORD_DECLARE, "declare", Line: 5, Col: 5>
+
+<IDENTIFIER, "Email", Line: 5, Col: 13>
+
+<OP_ASSIGNMENT, "=", Line: 5, Col: 19>
+
+[ERROR] Illegal Character at Line 5, Col 21: '"' -> Character not defined in rules
+
+[ERROR] Illegal Character at Line 5, Col 22: 'u' -> Character not defined in rules
+
+[ERROR] Illegal Character at Line 5, Col 23: 's' -> Character not defined in rules
+
+[ERROR] Illegal Character at Line 5, Col 24: 'e' -> Character not defined in rules
+
+[ERROR] Illegal Character at Line 5, Col 25: 'r' -> Character not defined in rules
+
+[ERROR] Illegal Character at Line 5, Col 26: '@' -> Character not defined in rules
+
+[ERROR] Illegal Character at Line 7, Col 5: '$' -> Character not defined in rules
+
+[ERROR] Illegal Character at Line 7, Col 7: '@' -> Character not defined in rules
+
+<KEYWORD_FINISH, "finish", Line: 8, Col: 1>
+
+
+
+--- Symbol Table ---
+
+Identifier           Type            First Line Frequency
+
+-----------------------------------------------------------
+
+Email                Identifier      5          1
+
+Price                Identifier      3          1
+
+Invalid              Identifier      2          1
+
+
+
+--- Error Report ---
+
+[ERROR] Illegal Character at Line 3, Col 26: '.' -> Character not defined in rules
+
+[ERROR] Illegal Character at Line 5, Col 21: '"' -> Character not defined in rules
+
+[ERROR] Illegal Character at Line 5, Col 22: 'u' -> Character not defined in rules
+
+[ERROR] Illegal Character at Line 5, Col 23: 's' -> Character not defined in rules
+
+[ERROR] Illegal Character at Line 5, Col 24: 'e' -> Character not defined in rules
+
+[ERROR] Illegal Character at Line 5, Col 25: 'r' -> Character not defined in rules
+
+[ERROR] Illegal Character at Line 5, Col 26: '@' -> Character not defined in rules
+
+[ERROR] Illegal Character at Line 7, Col 5: '$' -> Character not defined in rules
+
+[ERROR] Illegal Character at Line 7, Col 7: '@' -> Character not defined in rules
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+TEST5
+====== MANUAL SCANNER ======
+
+<KEYWORD_START, "start", Line: 1, Col: 1>
+
+<KEYWORD_DECLARE, "declare", Line: 8, Col: 5>
+
+<IDENTIFIER, "X", Line: 8, Col: 13>
+
+<OP_ASSIGNMENT, "=", Line: 8, Col: 15>
+
+<INTEGER_LITERAL, "10", Line: 8, Col: 17>
+
+<KEYWORD_FINISH, "finish", Line: 9, Col: 1>
+
+
+
+--- Scanner Statistics ---
+
+Total Tokens: 6
+
+Lines Processed: 9
+
+Comments Removed: 2
+
+KEYWORD_START: 1
+
+KEYWORD_DECLARE: 1
+
+IDENTIFIER: 1
+
+INTEGER_LITERAL: 1
+
+OP_ASSIGNMENT: 1
+
+KEYWORD_FINISH: 1
+
+
+
+--- Symbol Table ---
+
+Identifier           Type            First Line Frequency
+
+-----------------------------------------------------------
+
+X                    Identifier      8          1
+
+
+
+--- Error Report ---
+
+
+
+
+
+====== JFLEX SCANNER ======
+
+<KEYWORD_START, "start", Line: 1, Col: 1>
+
+<KEYWORD_DECLARE, "declare", Line: 8, Col: 5>
+
+<IDENTIFIER, "X", Line: 8, Col: 13>
+
+<OP_ASSIGNMENT, "=", Line: 8, Col: 15>
+
+<INTEGER_LITERAL, "10", Line: 8, Col: 17>
+
+<KEYWORD_FINISH, "finish", Line: 9, Col: 1>
+
+
+
+--- Symbol Table ---
+
+Identifier           Type            First Line Frequency
+
+-----------------------------------------------------------
+
+X                    Identifier      8          1
+
+
+
+--- Error Report ---

@@ -1,0 +1,31 @@
+ Regular Expression Specifications
+The following regular expressions define the lexical rules for the scanner, as per the
+assignment requirements.
+
+
+
+
+
+Keywords
+Regex:
+(start|finish|loop|condition|declare|output|input|function|return|break|continue|else)
+• Note: Keywords are case-sensitive.
+Identifiers
+Regex: [A-Z][a-z0-9_]{0,30}
+• Rule: Must start with an uppercase letter, followed by lowercase letters, digits, or
+underscores. Maximum length is 31 characters.
+Integer Literals
+Regex: [+-]?[0-9]+
+• Examples: +100, -5, 42.
+Floating-Point Literals
+Regex: [+-]?[0-9]+\.[0-9]{1,6}([eE][+-]?[0-9]+)?
+• Examples: 3.14, -0.01, 1.5e-2.
+String Literals
+Regex: \"([^\"\\]|\\.)*\"
+• Rule: Supports escape sequences (\", \\, \n, \t, \r).
+Character Literals
+Regex: '([^'\\]|\\.)'
+Comments
+• Single-line: ##[^\n]*
+• Multi-line: #\*([^*]|[\r\n]|(\*+([^*/]|[\r\n])))*\*+# (Logic: Starts with #*, ends with
+*#).

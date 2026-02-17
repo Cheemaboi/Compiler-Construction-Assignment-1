@@ -1,0 +1,8 @@
+start
+    declare Mes_sage = "Line 1\nLine 2\tTabbed"
+    declare Char_test = 'A'
+    declare New_line = '\n'
+    
+    declare Is_valid = true
+    output Mes_sage
+finish
